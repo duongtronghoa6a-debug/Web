@@ -1,0 +1,29 @@
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.user-table th {
+    background-color: #6c85bd;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: 500;
+}
+
+.user-table td {
+    padding: 12px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.user-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
